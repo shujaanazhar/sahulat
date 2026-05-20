@@ -1,0 +1,28 @@
+# Tasks Plan - Day 1: Foundations & Spikes
+
+- `[x]` User approval of Workplan and `.env` setup.
+- `[x]` Backend Scaffold
+  - `[x]` Create `requirements.txt`, `Dockerfile`
+  - `[x]` Create `backend/app/main.py`
+  - `[x]` Setup Google ADK / Gemini API Client structure (`backend/app/tools/gemini_client.py`)
+  - `[x]` Create mock provider dataset (`backend/mock_data/providers.json`)
+- `[ ]` Spikes
+  - `[ ]` Audio Quality Spike script (Test 2.5 Flash vs 3.1 Pro on Urdu text representation)
+  - `[x]` Cloud Run hello-world deployment (using the basic `main.py` Dockerfile created)
+- `[x]` Backend Core (Day 3)
+  - `[x]` Implement Booking Agent (`backend/app/agents/booking.py`)
+  - `[x]` Implement Follow-up Agent (`backend/app/agents/followup.py`)
+  - `[x]` Implement Supabase Client (`backend/app/tools/supabase_client.py`)
+  - `[x]` Integrate Booking and Trace Logging in `main.py`
+- `[ ]` Frontend Scaffold (Flutter)
+  - `[ ]` Initialize Flutter project
+  - `[ ]` Scaffold Chat screen UI
+  - `[ ]` Build Map Screen
+  - `[ ]` Build Booking Confirmation Screen
+- `[x]` Documentation & Submission (Day 4)
+  - `[x]` Write `README.md`
+  - `[x]` Write `docs/architecture.md`
+  - `[x]` Write `docs/antigravity-usage.md`
+  - `[x]` Write `docs/demo-script.md`
+  - `[ ]` Build Map Screen
+  - `[ ]` Build Booking Confirmation Screen

@@ -1,0 +1,482 @@
+{
+  "_meta": {
+    "description": "Hand-crafted dummy provider directory for Sahulat hackathon demo. 50 entries across plumber, electrician, AC technician, tutor, beautician services in 4 Pakistani cities. Used by Discovery Agent and Provider Persona simulator.",
+    "schema": {
+      "id": "unique short id",
+      "name": "business name (culturally plausible)",
+      "service": "plumber | electrician | ac_technician | tutor | beautician",
+      "tutor_subject": "for tutors only: maths | physics | chemistry | quran | english",
+      "location_key": "joins to locations.json[].key",
+      "address_label": "human-readable address",
+      "lat": "decimal degrees",
+      "lng": "decimal degrees",
+      "rating": "0.0 to 5.0",
+      "price_range_pkr": "[min, max]",
+      "languages_spoken": ["urdu", "english", "punjabi", "sindhi", "pashto"],
+      "response_style": "friendly | brusque | professional | chatty | terse",
+      "availability_today": "boolean — for demo determinism",
+      "availability_tomorrow": "boolean",
+      "typical_eta_minutes": "int — how soon they can arrive",
+      "years_experience": "int"
+    },
+    "last_updated": "2026-05-16",
+    "note": "All entries are fictional. Any resemblance to real businesses is coincidental."
+  },
+  "providers": [
+    {
+      "id": "P001", "name": "Ali AC Services", "service": "ac_technician",
+      "location_key": "g-13", "address_label": "Main G-13 Markaz, Islamabad",
+      "lat": 33.6535, "lng": 72.9825,
+      "rating": 4.7, "price_range_pkr": [1500, 4500],
+      "languages_spoken": ["urdu", "english"],
+      "response_style": "professional", "availability_today": false, "availability_tomorrow": true,
+      "typical_eta_minutes": 45, "years_experience": 8
+    },
+    {
+      "id": "P002", "name": "Khan Cool Air", "service": "ac_technician",
+      "location_key": "g-13", "address_label": "Street 4, G-13/3, Islamabad",
+      "lat": 33.6510, "lng": 72.9795,
+      "rating": 4.3, "price_range_pkr": [1200, 3500],
+      "languages_spoken": ["urdu", "pashto"],
+      "response_style": "friendly", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 60, "years_experience": 5
+    },
+    {
+      "id": "P003", "name": "Rapid AC Repair", "service": "ac_technician",
+      "location_key": "g-11", "address_label": "G-11 Markaz, Islamabad",
+      "lat": 33.6705, "lng": 73.0075,
+      "rating": 4.5, "price_range_pkr": [1800, 5000],
+      "languages_spoken": ["urdu", "english", "punjabi"],
+      "response_style": "brusque", "availability_today": false, "availability_tomorrow": true,
+      "typical_eta_minutes": 90, "years_experience": 12
+    },
+    {
+      "id": "P004", "name": "Cool Master Karachi", "service": "ac_technician",
+      "location_key": "dha-karachi", "address_label": "Khayaban-e-Shahbaz, DHA Phase 6, Karachi",
+      "lat": 24.8035, "lng": 67.0515,
+      "rating": 4.6, "price_range_pkr": [2000, 5500],
+      "languages_spoken": ["urdu", "english"],
+      "response_style": "professional", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 40, "years_experience": 10
+    },
+    {
+      "id": "P005", "name": "Saleem AC & Refrigeration", "service": "ac_technician",
+      "location_key": "gulshan-iqbal", "address_label": "Block 13-D, Gulshan-e-Iqbal, Karachi",
+      "lat": 24.9185, "lng": 67.0935,
+      "rating": 4.1, "price_range_pkr": [1000, 3000],
+      "languages_spoken": ["urdu", "sindhi"],
+      "response_style": "chatty", "availability_today": true, "availability_tomorrow": false,
+      "typical_eta_minutes": 75, "years_experience": 6
+    },
+    {
+      "id": "P006", "name": "Lahore Cooling Co.", "service": "ac_technician",
+      "location_key": "gulberg", "address_label": "MM Alam Road, Gulberg III, Lahore",
+      "lat": 31.5180, "lng": 74.3475,
+      "rating": 4.8, "price_range_pkr": [2500, 6000],
+      "languages_spoken": ["urdu", "english", "punjabi"],
+      "response_style": "professional", "availability_today": false, "availability_tomorrow": true,
+      "typical_eta_minutes": 60, "years_experience": 15
+    },
+    {
+      "id": "P007", "name": "Yasir AC Repair", "service": "ac_technician",
+      "location_key": "satellite-town", "address_label": "Block C, Satellite Town, Rawalpindi",
+      "lat": 33.6325, "lng": 73.0655,
+      "rating": 4.0, "price_range_pkr": [900, 2800],
+      "languages_spoken": ["urdu", "punjabi"],
+      "response_style": "terse", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 50, "years_experience": 4
+    },
+
+    {
+      "id": "P008", "name": "Iqbal Plumbing Services", "service": "plumber",
+      "location_key": "g-9", "address_label": "G-9 Markaz, Islamabad",
+      "lat": 33.6905, "lng": 73.0475,
+      "rating": 4.6, "price_range_pkr": [800, 3000],
+      "languages_spoken": ["urdu", "punjabi"],
+      "response_style": "friendly", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 35, "years_experience": 11
+    },
+    {
+      "id": "P009", "name": "Bashir Plumbers", "service": "plumber",
+      "location_key": "g-10", "address_label": "G-10/3, Islamabad",
+      "lat": 33.6790, "lng": 73.0225,
+      "rating": 3.9, "price_range_pkr": [600, 2200],
+      "languages_spoken": ["urdu"],
+      "response_style": "brusque", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 25, "years_experience": 7
+    },
+    {
+      "id": "P010", "name": "Zaheer Plumbing Works", "service": "plumber",
+      "location_key": "f-10", "address_label": "F-10 Markaz, Islamabad",
+      "lat": 33.6905, "lng": 73.0155,
+      "rating": 4.4, "price_range_pkr": [900, 2800],
+      "languages_spoken": ["urdu", "english"],
+      "response_style": "professional", "availability_today": false, "availability_tomorrow": true,
+      "typical_eta_minutes": 45, "years_experience": 9
+    },
+    {
+      "id": "P011", "name": "Karachi Pipe Masters", "service": "plumber",
+      "location_key": "clifton", "address_label": "Block 5, Clifton, Karachi",
+      "lat": 24.8142, "lng": 67.0305,
+      "rating": 4.7, "price_range_pkr": [1200, 4000],
+      "languages_spoken": ["urdu", "english"],
+      "response_style": "professional", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 40, "years_experience": 13
+    },
+    {
+      "id": "P012", "name": "Rashid Plumbers", "service": "plumber",
+      "location_key": "north-nazimabad", "address_label": "Block H, North Nazimabad, Karachi",
+      "lat": 24.9450, "lng": 67.0360,
+      "rating": 4.0, "price_range_pkr": [700, 2500],
+      "languages_spoken": ["urdu", "sindhi"],
+      "response_style": "chatty", "availability_today": true, "availability_tomorrow": false,
+      "typical_eta_minutes": 50, "years_experience": 6
+    },
+    {
+      "id": "P013", "name": "Lahore Plumbing Co.", "service": "plumber",
+      "location_key": "dha-lahore", "address_label": "Phase 4, DHA, Lahore",
+      "lat": 31.4748, "lng": 74.4088,
+      "rating": 4.5, "price_range_pkr": [1000, 3200],
+      "languages_spoken": ["urdu", "english", "punjabi"],
+      "response_style": "professional", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 30, "years_experience": 10
+    },
+    {
+      "id": "P014", "name": "Akram Plumbing", "service": "plumber",
+      "location_key": "model-town", "address_label": "M Block, Model Town, Lahore",
+      "lat": 31.4858, "lng": 74.3220,
+      "rating": 4.2, "price_range_pkr": [800, 2600],
+      "languages_spoken": ["urdu", "punjabi"],
+      "response_style": "terse", "availability_today": false, "availability_tomorrow": true,
+      "typical_eta_minutes": 55, "years_experience": 8
+    },
+    {
+      "id": "P015", "name": "Saddar Plumbers Rwp", "service": "plumber",
+      "location_key": "saddar-rwp", "address_label": "Saddar Bazaar, Rawalpindi",
+      "lat": 33.5955, "lng": 73.0445,
+      "rating": 3.8, "price_range_pkr": [500, 1800],
+      "languages_spoken": ["urdu", "punjabi"],
+      "response_style": "friendly", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 30, "years_experience": 5
+    },
+
+    {
+      "id": "P016", "name": "Zia Electrical Services", "service": "electrician",
+      "location_key": "f-7", "address_label": "F-7 Markaz, Islamabad",
+      "lat": 33.7180, "lng": 73.0575,
+      "rating": 4.8, "price_range_pkr": [1000, 4500],
+      "languages_spoken": ["urdu", "english"],
+      "response_style": "professional", "availability_today": false, "availability_tomorrow": true,
+      "typical_eta_minutes": 40, "years_experience": 14
+    },
+    {
+      "id": "P017", "name": "Hamid Electric Works", "service": "electrician",
+      "location_key": "f-8", "address_label": "F-8/3, Islamabad",
+      "lat": 33.7105, "lng": 73.0485,
+      "rating": 4.3, "price_range_pkr": [800, 3000],
+      "languages_spoken": ["urdu"],
+      "response_style": "friendly", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 35, "years_experience": 7
+    },
+    {
+      "id": "P018", "name": "Asghar Electrician", "service": "electrician",
+      "location_key": "g-11", "address_label": "G-11/2, Islamabad",
+      "lat": 33.6705, "lng": 73.0070,
+      "rating": 4.0, "price_range_pkr": [600, 2200],
+      "languages_spoken": ["urdu", "punjabi"],
+      "response_style": "brusque", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 30, "years_experience": 6
+    },
+    {
+      "id": "P019", "name": "Electric King Karachi", "service": "electrician",
+      "location_key": "dha-karachi", "address_label": "Phase 8, DHA, Karachi",
+      "lat": 24.8045, "lng": 67.0520,
+      "rating": 4.7, "price_range_pkr": [1500, 5500],
+      "languages_spoken": ["urdu", "english"],
+      "response_style": "professional", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 35, "years_experience": 12
+    },
+    {
+      "id": "P020", "name": "Wahid Electrician", "service": "electrician",
+      "location_key": "gulshan-iqbal", "address_label": "Block 6, Gulshan-e-Iqbal, Karachi",
+      "lat": 24.9175, "lng": 67.0925,
+      "rating": 3.9, "price_range_pkr": [500, 2000],
+      "languages_spoken": ["urdu"],
+      "response_style": "terse", "availability_today": true, "availability_tomorrow": false,
+      "typical_eta_minutes": 60, "years_experience": 4
+    },
+    {
+      "id": "P021", "name": "Bright Spark Lahore", "service": "electrician",
+      "location_key": "johar-town", "address_label": "B Block, Johar Town, Lahore",
+      "lat": 31.4715, "lng": 74.2785,
+      "rating": 4.6, "price_range_pkr": [1200, 4000],
+      "languages_spoken": ["urdu", "english", "punjabi"],
+      "response_style": "chatty", "availability_today": false, "availability_tomorrow": true,
+      "typical_eta_minutes": 45, "years_experience": 9
+    },
+    {
+      "id": "P022", "name": "Tariq Electrical", "service": "electrician",
+      "location_key": "gulberg", "address_label": "Liberty Roundabout, Gulberg, Lahore",
+      "lat": 31.5170, "lng": 74.3465,
+      "rating": 4.4, "price_range_pkr": [900, 3200],
+      "languages_spoken": ["urdu", "punjabi"],
+      "response_style": "friendly", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 40, "years_experience": 8
+    },
+    {
+      "id": "P023", "name": "Rwp Power Solutions", "service": "electrician",
+      "location_key": "bahria-town-rwp", "address_label": "Phase 4, Bahria Town, Rawalpindi",
+      "lat": 33.5305, "lng": 73.0805,
+      "rating": 4.5, "price_range_pkr": [1000, 3500],
+      "languages_spoken": ["urdu", "english"],
+      "response_style": "professional", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 50, "years_experience": 11
+    },
+
+    {
+      "id": "P024", "name": "Sir Adnan Maths Academy", "service": "tutor", "tutor_subject": "maths",
+      "location_key": "f-10", "address_label": "Home tutor — F-10, Islamabad",
+      "lat": 33.6895, "lng": 73.0148,
+      "rating": 4.9, "price_range_pkr": [3000, 8000],
+      "languages_spoken": ["urdu", "english"],
+      "response_style": "professional", "availability_today": false, "availability_tomorrow": true,
+      "typical_eta_minutes": 0, "years_experience": 12
+    },
+    {
+      "id": "P025", "name": "Ms. Fatima Physics", "service": "tutor", "tutor_subject": "physics",
+      "location_key": "g-13", "address_label": "Home tutor — G-13, Islamabad",
+      "lat": 33.6525, "lng": 72.9815,
+      "rating": 4.7, "price_range_pkr": [2500, 6000],
+      "languages_spoken": ["urdu", "english"],
+      "response_style": "friendly", "availability_today": false, "availability_tomorrow": true,
+      "typical_eta_minutes": 0, "years_experience": 8
+    },
+    {
+      "id": "P026", "name": "Qari Bilal Quran Tutor", "service": "tutor", "tutor_subject": "quran",
+      "location_key": "g-10", "address_label": "Home tutor — G-10, Islamabad",
+      "lat": 33.6785, "lng": 73.0215,
+      "rating": 4.8, "price_range_pkr": [2000, 5000],
+      "languages_spoken": ["urdu", "arabic"],
+      "response_style": "professional", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 0, "years_experience": 15
+    },
+    {
+      "id": "P027", "name": "Sir Imran Maths", "service": "tutor", "tutor_subject": "maths",
+      "location_key": "dha-karachi", "address_label": "Home tutor — DHA, Karachi",
+      "lat": 24.8038, "lng": 67.0512,
+      "rating": 4.6, "price_range_pkr": [3500, 9000],
+      "languages_spoken": ["urdu", "english"],
+      "response_style": "professional", "availability_today": false, "availability_tomorrow": true,
+      "typical_eta_minutes": 0, "years_experience": 10
+    },
+    {
+      "id": "P028", "name": "Ms. Ayesha English", "service": "tutor", "tutor_subject": "english",
+      "location_key": "clifton", "address_label": "Home tutor — Clifton, Karachi",
+      "lat": 24.8140, "lng": 67.0300,
+      "rating": 4.5, "price_range_pkr": [2500, 6500],
+      "languages_spoken": ["english", "urdu"],
+      "response_style": "chatty", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 0, "years_experience": 6
+    },
+    {
+      "id": "P029", "name": "Sir Faisal Chemistry", "service": "tutor", "tutor_subject": "chemistry",
+      "location_key": "gulshan-iqbal", "address_label": "Home tutor — Gulshan, Karachi",
+      "lat": 24.9180, "lng": 67.0930,
+      "rating": 4.4, "price_range_pkr": [2200, 5500],
+      "languages_spoken": ["urdu", "english"],
+      "response_style": "terse", "availability_today": true, "availability_tomorrow": false,
+      "typical_eta_minutes": 0, "years_experience": 7
+    },
+    {
+      "id": "P030", "name": "Ms. Nadia Physics", "service": "tutor", "tutor_subject": "physics",
+      "location_key": "gulberg", "address_label": "Home tutor — Gulberg, Lahore",
+      "lat": 31.5175, "lng": 74.3470,
+      "rating": 4.8, "price_range_pkr": [3000, 7500],
+      "languages_spoken": ["urdu", "english", "punjabi"],
+      "response_style": "professional", "availability_today": false, "availability_tomorrow": true,
+      "typical_eta_minutes": 0, "years_experience": 11
+    },
+    {
+      "id": "P031", "name": "Qari Yousaf Quran", "service": "tutor", "tutor_subject": "quran",
+      "location_key": "model-town", "address_label": "Home tutor — Model Town, Lahore",
+      "lat": 31.4850, "lng": 74.3210,
+      "rating": 4.9, "price_range_pkr": [1800, 4500],
+      "languages_spoken": ["urdu", "arabic", "punjabi"],
+      "response_style": "professional", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 0, "years_experience": 18
+    },
+    {
+      "id": "P032", "name": "Sir Hassan Maths", "service": "tutor", "tutor_subject": "maths",
+      "location_key": "johar-town", "address_label": "Home tutor — Johar Town, Lahore",
+      "lat": 31.4712, "lng": 74.2780,
+      "rating": 4.3, "price_range_pkr": [2000, 5000],
+      "languages_spoken": ["urdu", "english", "punjabi"],
+      "response_style": "friendly", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 0, "years_experience": 5
+    },
+
+    {
+      "id": "P033", "name": "Glamour Studio F-7", "service": "beautician",
+      "location_key": "f-7", "address_label": "F-7 Markaz, Islamabad",
+      "lat": 33.7178, "lng": 73.0572,
+      "rating": 4.7, "price_range_pkr": [2000, 12000],
+      "languages_spoken": ["urdu", "english"],
+      "response_style": "chatty", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 0, "years_experience": 9
+    },
+    {
+      "id": "P034", "name": "Sana's Salon", "service": "beautician",
+      "location_key": "f-11", "address_label": "F-11 Markaz, Islamabad",
+      "lat": 33.6815, "lng": 73.0035,
+      "rating": 4.4, "price_range_pkr": [1500, 8000],
+      "languages_spoken": ["urdu"],
+      "response_style": "friendly", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 0, "years_experience": 6
+    },
+    {
+      "id": "P035", "name": "Roma Beauty Karachi", "service": "beautician",
+      "location_key": "dha-karachi", "address_label": "Khayaban-e-Bukhari, DHA, Karachi",
+      "lat": 24.8030, "lng": 67.0508,
+      "rating": 4.8, "price_range_pkr": [3000, 18000],
+      "languages_spoken": ["urdu", "english"],
+      "response_style": "professional", "availability_today": false, "availability_tomorrow": true,
+      "typical_eta_minutes": 0, "years_experience": 12
+    },
+    {
+      "id": "P036", "name": "Bridal House Clifton", "service": "beautician",
+      "location_key": "clifton", "address_label": "Block 4, Clifton, Karachi",
+      "lat": 24.8135, "lng": 67.0295,
+      "rating": 4.6, "price_range_pkr": [4000, 25000],
+      "languages_spoken": ["urdu", "english"],
+      "response_style": "chatty", "availability_today": false, "availability_tomorrow": true,
+      "typical_eta_minutes": 0, "years_experience": 14
+    },
+    {
+      "id": "P037", "name": "Gulberg Beauty Lounge", "service": "beautician",
+      "location_key": "gulberg", "address_label": "MM Alam Road, Gulberg, Lahore",
+      "lat": 31.5172, "lng": 74.3468,
+      "rating": 4.9, "price_range_pkr": [3500, 22000],
+      "languages_spoken": ["urdu", "english", "punjabi"],
+      "response_style": "professional", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 0, "years_experience": 11
+    },
+    {
+      "id": "P038", "name": "Hina's Home Service", "service": "beautician",
+      "location_key": "dha-lahore", "address_label": "Phase 5, DHA, Lahore",
+      "lat": 31.4745, "lng": 74.4085,
+      "rating": 4.5, "price_range_pkr": [2500, 14000],
+      "languages_spoken": ["urdu", "punjabi"],
+      "response_style": "friendly", "availability_today": true, "availability_tomorrow": false,
+      "typical_eta_minutes": 30, "years_experience": 7
+    },
+    {
+      "id": "P039", "name": "Saima Beauty Rwp", "service": "beautician",
+      "location_key": "satellite-town", "address_label": "Block A, Satellite Town, Rawalpindi",
+      "lat": 33.6322, "lng": 73.0652,
+      "rating": 4.2, "price_range_pkr": [1500, 9000],
+      "languages_spoken": ["urdu", "punjabi"],
+      "response_style": "chatty", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 0, "years_experience": 5
+    },
+
+    {
+      "id": "P040", "name": "QuickFix AC Repair", "service": "ac_technician",
+      "location_key": "blue-area", "address_label": "Jinnah Avenue, Blue Area, Islamabad",
+      "lat": 33.7248, "lng": 73.0685,
+      "rating": 4.2, "price_range_pkr": [1500, 4000],
+      "languages_spoken": ["urdu", "english"],
+      "response_style": "terse", "availability_today": true, "availability_tomorrow": false,
+      "typical_eta_minutes": 55, "years_experience": 6
+    },
+    {
+      "id": "P041", "name": "Nadeem Plumbing", "service": "plumber",
+      "location_key": "f-7", "address_label": "F-7/2, Islamabad",
+      "lat": 33.7170, "lng": 73.0568,
+      "rating": 4.3, "price_range_pkr": [900, 2800],
+      "languages_spoken": ["urdu", "punjabi"],
+      "response_style": "friendly", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 30, "years_experience": 9
+    },
+    {
+      "id": "P042", "name": "Karachi Electric Pros", "service": "electrician",
+      "location_key": "north-nazimabad", "address_label": "Block L, North Nazimabad, Karachi",
+      "lat": 24.9442, "lng": 67.0352,
+      "rating": 4.4, "price_range_pkr": [800, 3000],
+      "languages_spoken": ["urdu", "sindhi"],
+      "response_style": "professional", "availability_today": false, "availability_tomorrow": true,
+      "typical_eta_minutes": 50, "years_experience": 8
+    },
+    {
+      "id": "P043", "name": "Ms. Saba Maths", "service": "tutor", "tutor_subject": "maths",
+      "location_key": "f-11", "address_label": "Home tutor — F-11, Islamabad",
+      "lat": 33.6812, "lng": 73.0032,
+      "rating": 4.6, "price_range_pkr": [2500, 6500],
+      "languages_spoken": ["urdu", "english"],
+      "response_style": "friendly", "availability_today": false, "availability_tomorrow": true,
+      "typical_eta_minutes": 0, "years_experience": 7
+    },
+    {
+      "id": "P044", "name": "Kashif AC Lahore", "service": "ac_technician",
+      "location_key": "model-town", "address_label": "C Block, Model Town, Lahore",
+      "lat": 31.4855, "lng": 74.3218,
+      "rating": 4.0, "price_range_pkr": [1100, 3200],
+      "languages_spoken": ["urdu", "punjabi"],
+      "response_style": "chatty", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 65, "years_experience": 5
+    },
+    {
+      "id": "P045", "name": "Ali Beauty Salon", "service": "beautician",
+      "location_key": "saddar-rwp", "address_label": "Saddar, Rawalpindi",
+      "lat": 33.5952, "lng": 73.0442,
+      "rating": 3.9, "price_range_pkr": [1200, 7000],
+      "languages_spoken": ["urdu", "punjabi"],
+      "response_style": "friendly", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 0, "years_experience": 4
+    },
+    {
+      "id": "P046", "name": "Pioneer Plumbing Karachi", "service": "plumber",
+      "location_key": "gulshan-iqbal", "address_label": "Block 7, Gulshan-e-Iqbal, Karachi",
+      "lat": 24.9178, "lng": 67.0928,
+      "rating": 4.5, "price_range_pkr": [1000, 3200],
+      "languages_spoken": ["urdu", "english"],
+      "response_style": "professional", "availability_today": true, "availability_tomorrow": false,
+      "typical_eta_minutes": 40, "years_experience": 12
+    },
+    {
+      "id": "P047", "name": "Sir Umar Physics", "service": "tutor", "tutor_subject": "physics",
+      "location_key": "saddar-rwp", "address_label": "Home tutor — Saddar, Rawalpindi",
+      "lat": 33.5948, "lng": 73.0438,
+      "rating": 4.5, "price_range_pkr": [2000, 5000],
+      "languages_spoken": ["urdu", "english", "punjabi"],
+      "response_style": "professional", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 0, "years_experience": 9
+    },
+    {
+      "id": "P048", "name": "Quick Spark Electric", "service": "electrician",
+      "location_key": "blue-area", "address_label": "Blue Area, Islamabad",
+      "lat": 33.7250, "lng": 73.0682,
+      "rating": 4.1, "price_range_pkr": [700, 2500],
+      "languages_spoken": ["urdu"],
+      "response_style": "terse", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 35, "years_experience": 5
+    },
+    {
+      "id": "P049", "name": "Bilal AC Services Karachi", "service": "ac_technician",
+      "location_key": "clifton", "address_label": "Block 3, Clifton, Karachi",
+      "lat": 24.8137, "lng": 67.0297,
+      "rating": 4.5, "price_range_pkr": [1700, 4800],
+      "languages_spoken": ["urdu", "english"],
+      "response_style": "professional", "availability_today": false, "availability_tomorrow": true,
+      "typical_eta_minutes": 50, "years_experience": 11
+    },
+    {
+      "id": "P050", "name": "Mehwish Home Beauty", "service": "beautician",
+      "location_key": "johar-town", "address_label": "Home service — Johar Town, Lahore",
+      "lat": 31.4708, "lng": 74.2782,
+      "rating": 4.3, "price_range_pkr": [1800, 9500],
+      "languages_spoken": ["urdu", "punjabi"],
+      "response_style": "chatty", "availability_today": true, "availability_tomorrow": true,
+      "typical_eta_minutes": 30, "years_experience": 6
+    }
+  ]
+}

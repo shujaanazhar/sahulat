@@ -1,0 +1,61 @@
+# Secrets — NEVER commit
+.env
+.env.local
+.env.*.local
+secrets/
+*.pem
+*.key
+
+# Submission artifacts (zips and built APKs go on Google Drive, not in repo)
+submission/
+*.apk
+*.aab
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+*.egg-info/
+
+# Node / Expo
+node_modules/
+.expo/
+.expo-shared/
+dist/
+web-build/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Native / build artefacts
+*.apk
+*.aab
+*.ipa
+android/build/
+android/app/build/
+ios/build/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Antigravity / agent caches (keep traces but not internal cache)
+.antigravity/cache/
+.antigravity/tmp/
+
+# Test coverage / artefacts
+.tox/
+coverage.xml
+*.cover

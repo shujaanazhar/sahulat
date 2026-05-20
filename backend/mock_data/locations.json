@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "description": "Hand-crafted lookup table mapping Pakistani neighborhoods to lat/lng centroids. Used by Discovery Agent to resolve user-provided location intent (e.g., 'G-13') to coordinates. NOT precise — illustrative dummy data for hackathon demo.",
+    "coordinate_system": "WGS84 decimal degrees",
+    "source": "Synthesized — approximate centroids only",
+    "last_updated": "2026-05-16"
+  },
+  "locations": [
+    {"key": "g-9", "label": "G-9, Islamabad", "city": "Islamabad", "lat": 33.6900, "lng": 73.0470},
+    {"key": "g-10", "label": "G-10, Islamabad", "city": "Islamabad", "lat": 33.6786, "lng": 73.0218},
+    {"key": "g-11", "label": "G-11, Islamabad", "city": "Islamabad", "lat": 33.6700, "lng": 73.0070},
+    {"key": "g-13", "label": "G-13, Islamabad", "city": "Islamabad", "lat": 33.6520, "lng": 72.9810},
+    {"key": "f-7", "label": "F-7, Islamabad", "city": "Islamabad", "lat": 33.7176, "lng": 73.0570},
+    {"key": "f-8", "label": "F-8, Islamabad", "city": "Islamabad", "lat": 33.7100, "lng": 73.0480},
+    {"key": "f-10", "label": "F-10, Islamabad", "city": "Islamabad", "lat": 33.6900, "lng": 73.0150},
+    {"key": "f-11", "label": "F-11, Islamabad", "city": "Islamabad", "lat": 33.6810, "lng": 73.0030},
+    {"key": "blue-area", "label": "Blue Area, Islamabad", "city": "Islamabad", "lat": 33.7244, "lng": 73.0680},
+    {"key": "dha-karachi", "label": "DHA, Karachi", "city": "Karachi", "lat": 24.8030, "lng": 67.0510},
+    {"key": "gulshan-iqbal", "label": "Gulshan-e-Iqbal, Karachi", "city": "Karachi", "lat": 24.9180, "lng": 67.0930},
+    {"key": "clifton", "label": "Clifton, Karachi", "city": "Karachi", "lat": 24.8138, "lng": 67.0299},
+    {"key": "north-nazimabad", "label": "North Nazimabad, Karachi", "city": "Karachi", "lat": 24.9446, "lng": 67.0356},
+    {"key": "dha-lahore", "label": "DHA, Lahore", "city": "Lahore", "lat": 31.4742, "lng": 74.4082},
+    {"key": "gulberg", "label": "Gulberg, Lahore", "city": "Lahore", "lat": 31.5176, "lng": 74.3471},
+    {"key": "model-town", "label": "Model Town, Lahore", "city": "Lahore", "lat": 31.4854, "lng": 74.3215},
+    {"key": "johar-town", "label": "Johar Town, Lahore", "city": "Lahore", "lat": 31.4710, "lng": 74.2780},
+    {"key": "saddar-rwp", "label": "Saddar, Rawalpindi", "city": "Rawalpindi", "lat": 33.5950, "lng": 73.0440},
+    {"key": "satellite-town", "label": "Satellite Town, Rawalpindi", "city": "Rawalpindi", "lat": 33.6320, "lng": 73.0650},
+    {"key": "bahria-town-rwp", "label": "Bahria Town, Rawalpindi", "city": "Rawalpindi", "lat": 33.5300, "lng": 73.0800}
+  ]
+}
